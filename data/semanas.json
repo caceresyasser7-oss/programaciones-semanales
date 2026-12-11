@@ -427,7 +427,7 @@
  "2026-12-14": {
   "lunes": "2026-12-14",
   "semana": 51,
-  "estado": "abierta",
+  "estado": "cerrada",
   "creadaEn": "2026-12-05T13:49:31.135Z",
   "config": {
    "planificador": "Yasser Caceres Rios",
@@ -437,6 +437,9 @@
   },
   "diasEquipo": {},
   "equiposExtra": [],
-  "trabajos": []
+  "trabajos": [],
+  "emision": "2026-12-11",
+  "cerradaEn": "2026-12-11T21:52:52.400Z",
+  "cerradaPor": "automático"
  }
 }
