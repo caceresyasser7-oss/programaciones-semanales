@@ -39,9 +39,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 11020.4,
+     "lectura": 11735.5,
      "uso": 12,
-     "fecha": "2026-10-19"
+     "fecha": "2026-12-27"
     }
    ]
   },
@@ -50,21 +50,21 @@
    "contadores": [
     {
      "nombre": "HD",
-     "lectura": 1270.5,
+     "lectura": 1360,
      "uso": 10,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     },
     {
      "nombre": "HP",
-     "lectura": 489.4,
+     "lectura": 585,
      "uso": 4,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     },
     {
      "nombre": "HE",
-     "lectura": 5756.4,
+     "lectura": 6145,
      "uso": 8,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     }
    ]
   },
@@ -96,21 +96,21 @@
    "contadores": [
     {
      "nombre": "HM",
-     "lectura": 2318.8,
+     "lectura": 2517.9,
      "uso": 10,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     },
     {
      "nombre": "HP1",
-     "lectura": 1272.9,
+     "lectura": 1497.4,
      "uso": 4,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     },
     {
      "nombre": "HP2",
-     "lectura": 1440.1,
+     "lectura": 1659,
      "uso": 4,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-27"
     }
    ]
   },
