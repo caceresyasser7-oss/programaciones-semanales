@@ -474,7 +474,7 @@
    "fechaRegistro": "2026-12-28",
    "sistema": "Motor diésel",
    "np": "5580013617",
-   "descripcion": "Inyectores (cambio)",
+   "descripcion": "Inyectores (cambio de los 6)",
    "fechaInst": "2026-12-28",
    "obs": "14312 h es lectura provisional: el ECM no registra bien el horómetro y se corregirá.",
    "vida": 3000,
