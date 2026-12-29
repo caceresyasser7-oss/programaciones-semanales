@@ -28,9 +28,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 9279.3,
+     "lectura": 14312,
      "uso": 12,
-     "fecha": null
+     "fecha": "2026-12-28"
     }
    ]
   },
@@ -475,9 +475,9 @@
    "sistema": "Motor diésel",
    "np": "5580013617",
    "descripcion": "Inyectores (cambio)",
-   "fechaInst": null,
-   "obs": "Falta vida útil y fecha de instalación. VERIFICAR: 14312 h es la lectura del ECM, que no registra bien el horómetro; se corregirá.",
-   "vida": null,
+   "fechaInst": "2026-12-28",
+   "obs": "14312 h es lectura provisional: el ECM no registra bien el horómetro y se corregirá.",
+   "vida": 3000,
    "horoInst": 14312,
    "creado": "2026-12-29T00:44:20.000Z"
   }
