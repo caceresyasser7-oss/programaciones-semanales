@@ -465,6 +465,21 @@
    "vida": 5000,
    "horoInst": 1310.6,
    "creado": "2026-11-23T14:14:18.316Z"
+  },
+  {
+   "id": "st1030-4-inyectores-14312",
+   "equipo": "ST1030 #4",
+   "contador": "Motor",
+   "tipo": "Sí",
+   "fechaRegistro": "2026-12-28",
+   "sistema": "Motor diésel",
+   "np": "5580013617",
+   "descripcion": "Inyectores (cambio)",
+   "fechaInst": null,
+   "obs": "Falta vida útil y fecha de instalación. VERIFICAR: 14312 h es la lectura del ECM, que no registra bien el horómetro; se corregirá.",
+   "vida": null,
+   "horoInst": 14312,
+   "creado": "2026-12-29T00:44:20.000Z"
   }
  ],
  "catalogo": [
