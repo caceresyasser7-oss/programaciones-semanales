@@ -46,6 +46,17 @@
    ]
   },
   {
+   "nombre": "ST1030 #6",
+   "contadores": [
+    {
+     "nombre": "Motor",
+     "lectura": 10308.6,
+     "uso": 12,
+     "fecha": "2026-12-30"
+    }
+   ]
+  },
+  {
    "nombre": "Simba S7D #2",
    "contadores": [
     {
@@ -480,6 +491,21 @@
    "vida": 3000,
    "horoInst": 14312,
    "creado": "2026-12-29T00:44:20.000Z"
+  },
+  {
+   "id": "st1030-6-cilindro-volteo-10308",
+   "equipo": "ST1030 #6",
+   "contador": "Motor",
+   "tipo": "Sí",
+   "fechaRegistro": "2026-12-30",
+   "sistema": "Sistema hidráulico",
+   "np": "5728001926",
+   "descripcion": "Cilindro de volteo (cambio)",
+   "fechaInst": null,
+   "obs": "Las 3000 h son el estimado para cambiar el kit de sellos. Falta fecha de instalación.",
+   "vida": 3000,
+   "horoInst": 10308.6,
+   "creado": "2026-12-31T00:08:02.000Z"
   }
  ],
  "catalogo": [
