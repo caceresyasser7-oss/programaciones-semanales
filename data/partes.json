@@ -502,7 +502,7 @@
    "np": "5728001926",
    "descripcion": "Cilindro de volteo (cambio)",
    "fechaInst": null,
-   "obs": "Las 3000 h son el estimado para cambiar el kit de sellos. Falta fecha de instalación.",
+   "obs": "Las 3000 h son el estimado para cambiar el kit de sellos (NP 6060013878). Falta fecha de instalación.",
    "vida": 3000,
    "horoInst": 10308.6,
    "creado": "2026-12-31T00:08:02.000Z"
