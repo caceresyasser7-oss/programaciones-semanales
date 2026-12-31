@@ -17,9 +17,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 9872.2,
+     "lectura": 9296.2,
      "uso": 12,
-     "fecha": null
+     "fecha": "2026-12-31"
     }
    ]
   },
@@ -521,6 +521,21 @@
    "vida": 3500,
    "horoInst": 14312,
    "creado": "2026-12-31T02:02:45.000Z"
+  },
+  {
+   "id": "st1030-3-mant125-9296",
+   "equipo": "ST1030 #3",
+   "contador": "Motor",
+   "tipo": "Registro",
+   "fechaRegistro": "2026-12-31",
+   "sistema": "Motor diésel",
+   "np": null,
+   "descripcion": "Mantenimiento 125 horas",
+   "fechaInst": "2026-12-31",
+   "obs": "Mantenimiento programado: solo registro, no genera alerta. Horómetro según foto del tablero; la lectura anterior en la página era 9872.2 h.",
+   "vida": 125,
+   "horoInst": 9296.2,
+   "creado": "2026-12-31T16:01:51.000Z"
   }
  ],
  "catalogo": [
