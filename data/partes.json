@@ -147,21 +147,21 @@
     },
     {
      "nombre": "motor electrico",
-     "lectura": 4836.54,
+     "lectura": 5588.89,
      "uso": 8,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-29"
     },
     {
      "nombre": "percusion",
-     "lectura": 1458.79,
+     "lectura": 1586.18,
      "uso": 4,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-29"
     },
     {
      "nombre": "empernador",
-     "lectura": 198.24,
+     "lectura": 214.27,
      "uso": 4,
-     "fecha": "2026-10-20"
+     "fecha": "2026-12-29"
     }
    ]
   }
