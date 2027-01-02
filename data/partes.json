@@ -559,10 +559,10 @@
    "tipo": "Sí",
    "fechaRegistro": "2027-01-02",
    "sistema": "Transmisión",
-   "np": null,
+   "np": "5580005234",
    "descripcion": "Válvula moduladora de presión de la transmisión (reparada)",
    "fechaInst": "2027-01-02",
-   "obs": "Se reparó porque se fisuró. NP por confirmar. Fecha y horómetro provisionales: es la última lectura registrada del equipo.",
+   "obs": "Se reparó porque se fisuró. Válvula de control completa; kit de sellos NP 5580013177. Fecha y horómetro provisionales: es la última lectura registrada del equipo.",
    "vida": 700,
    "horoInst": 10308.6,
    "creado": "2027-01-02T20:17:59.000Z"
