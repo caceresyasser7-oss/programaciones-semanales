@@ -141,9 +141,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 3482.6,
+     "lectura": 3562.9,
      "uso": 8,
-     "fecha": "2026-10-20"
+     "fecha": "2026-11-21"
     },
     {
      "nombre": "motor electrico",
@@ -544,10 +544,10 @@
    "tipo": "Sí",
    "fechaRegistro": "2027-01-02",
    "sistema": "Stinger",
-   "np": null,
+   "np": "3128340591",
    "descripcion": "Cilindro del stinger (reempacado)",
    "fechaInst": "2027-01-02",
-   "obs": "Stinger reparado: se cambió el cilindro por otro reempacado. Falta vida útil y NP. Horómetro provisional: es la lectura del 29/12/2026 (percusión 1586.18, motor eléctrico 5588.89).",
+   "obs": "Stinger reparado: se cambió el cilindro por otro reempacado. Kit de sellos NP 3177000318. Falta vida útil. Horómetro provisional: es la lectura del 29/12/2026 (percusión 1586.18, motor eléctrico 5588.89).",
    "vida": null,
    "horoInst": 1586.18,
    "creado": "2027-01-02T17:03:46.000Z"
