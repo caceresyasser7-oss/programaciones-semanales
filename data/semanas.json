@@ -477,5 +477,23 @@
   "emision": "2026-12-25",
   "cerradaEn": "2026-12-26T00:44:17.077Z",
   "cerradaPor": "automático"
+ },
+ "2027-01-04": {
+  "lunes": "2027-01-04",
+  "semana": 1,
+  "estado": "cerrada",
+  "creadaEn": "2027-01-02T01:44:54.879Z",
+  "config": {
+   "planificador": "Yasser Caceres Rios",
+   "tecnicos": 11,
+   "hhTecDia": 12,
+   "diasLab": 7
+  },
+  "diasEquipo": {},
+  "equiposExtra": [],
+  "trabajos": [],
+  "emision": "2027-01-01",
+  "cerradaEn": "2027-01-02T01:44:54.879Z",
+  "cerradaPor": "automático"
  }
 }
