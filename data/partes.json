@@ -28,9 +28,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 14312,
+     "lectura": 14321.7,
      "uso": 12,
-     "fecha": "2026-12-30"
+     "fecha": "2027-01-02"
     }
    ]
   },
@@ -39,9 +39,9 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 11735.5,
+     "lectura": 11784.2,
      "uso": 12,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     }
    ]
   },
@@ -61,9 +61,9 @@
    "contadores": [
     {
      "nombre": "HD",
-     "lectura": 1360,
+     "lectura": 1361.4,
      "uso": 10,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "HP",
@@ -73,9 +73,9 @@
     },
     {
      "nombre": "HE",
-     "lectura": 6145,
+     "lectura": 6174.7,
      "uso": 8,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     }
    ]
   },
@@ -107,21 +107,21 @@
    "contadores": [
     {
      "nombre": "HM",
-     "lectura": 2517.9,
+     "lectura": 2526.6,
      "uso": 10,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "HP1",
-     "lectura": 1497.4,
+     "lectura": 1506.4,
      "uso": 4,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "HP2",
-     "lectura": 1659,
+     "lectura": 1670.8,
      "uso": 4,
-     "fecha": "2026-12-27"
+     "fecha": "2027-01-02"
     }
    ]
   },
@@ -141,27 +141,27 @@
    "contadores": [
     {
      "nombre": "Motor",
-     "lectura": 3562.9,
+     "lectura": 3641.8,
      "uso": 8,
-     "fecha": "2026-11-21"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "motor electrico",
-     "lectura": 5588.89,
+     "lectura": 5599.73,
      "uso": 8,
-     "fecha": "2026-12-29"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "percusion",
-     "lectura": 1586.18,
+     "lectura": 1587.34,
      "uso": 4,
-     "fecha": "2026-12-29"
+     "fecha": "2027-01-02"
     },
     {
      "nombre": "empernador",
      "lectura": 214.27,
      "uso": 4,
-     "fecha": "2026-12-29"
+     "fecha": "2027-01-02"
     }
    ]
   }
@@ -547,9 +547,9 @@
    "np": "3128340591",
    "descripcion": "Cilindro del stinger (reempacado)",
    "fechaInst": "2027-01-02",
-   "obs": "Stinger reparado: se cambió el cilindro por otro reempacado. Kit de sellos NP 3177000318. Falta vida útil. Horómetro provisional: es la lectura del 29/12/2026 (percusión 1586.18, motor eléctrico 5588.89).",
+   "obs": "Stinger reparado: se cambió el cilindro por otro reempacado. Kit de sellos NP 3177000318. Falta vida útil. Horómetro provisional, de la hoja de horómetros (fecha por confirmar); motor eléctrico 5599.73.",
    "vida": null,
-   "horoInst": 1586.18,
+   "horoInst": 1587.34,
    "creado": "2027-01-02T17:03:46.000Z"
   }
  ],
