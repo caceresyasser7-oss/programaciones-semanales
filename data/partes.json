@@ -551,6 +551,21 @@
    "vida": null,
    "horoInst": 1587.34,
    "creado": "2027-01-02T17:03:46.000Z"
+  },
+  {
+   "id": "st1030-6-valvula-moduladora-20270102",
+   "equipo": "ST1030 #6",
+   "contador": "Motor",
+   "tipo": "Sí",
+   "fechaRegistro": "2027-01-02",
+   "sistema": "Transmisión",
+   "np": null,
+   "descripcion": "Válvula moduladora de presión de la transmisión (reparada)",
+   "fechaInst": "2027-01-02",
+   "obs": "Se reparó porque se fisuró. NP por confirmar. Fecha y horómetro provisionales: es la última lectura registrada del equipo.",
+   "vida": 700,
+   "horoInst": 10308.6,
+   "creado": "2027-01-02T20:17:59.000Z"
   }
  ],
  "catalogo": [
